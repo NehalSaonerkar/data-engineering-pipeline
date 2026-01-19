@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+airflow_venv/
+
+# Airflow runtime
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.db-journal
+airflow/*.pid
+airflow/__pycache__/
+
+# Hive / Derby
+metastore_db/
+derby.log
+
+# Spark
+spark-warehouse/
+tmp/
+
+# OS
+.DS_Store
+
